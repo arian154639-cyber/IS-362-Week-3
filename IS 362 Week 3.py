@@ -7,4 +7,3 @@ Data_for_DataFrame = {'Day': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,
 Distance = pd.DataFrame(Data_for_DataFrame)
 Distance['Cumulative_Distance'] = Distance['Miles_Ridden'].cumsum()
 print(Distance)
-
